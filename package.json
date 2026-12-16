@@ -1,0 +1,37 @@
+{
+  "name": "strapi-provider-email-sequenzy",
+  "version": "1.0.0",
+  "description": "Official Sequenzy email provider for Strapi v4 and v5",
+  "main": "src/index.js",
+  "license": "MIT",
+  "keywords": [
+    "strapi",
+    "strapi-provider",
+    "strapi-provider-email",
+    "sequenzy",
+    "email",
+    "transactional-email"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sequenzy/strapi-provider-email-sequenzy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sequenzy/strapi-provider-email-sequenzy/issues"
+  },
+  "homepage": "https://docs.sequenzy.com",
+  "peerDependencies": {
+    "@strapi/strapi": "^4.0.0 || ^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
